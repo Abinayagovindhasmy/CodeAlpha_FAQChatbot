@@ -1,0 +1,332 @@
+[
+  {
+    "id": 1,
+    "category": "Admissions",
+    "question": "How can I apply for admission to the university?",
+    "answer": "You can apply online through the official University Admissions Portal by registering an account, filling out the application form, uploading scanned academic transcripts and ID proof, and paying the application fee."
+  },
+  {
+    "id": 2,
+    "category": "Admissions",
+    "question": "What are the eligibility criteria for undergraduate programs?",
+    "answer": "Applicants for undergraduate programs must have passed Class 12 (or equivalent) from a recognized board with at least 50% aggregate marks (45% for reserved categories) in relevant subjects."
+  },
+  {
+    "id": 3,
+    "category": "Admissions",
+    "question": "What is the admission process for postgraduate courses?",
+    "answer": "Postgraduate admissions require a recognized bachelor's degree with a minimum of 50% marks, followed by a valid entrance test score (such as GATE, CAT, or the University Entrance Exam) and a personal interview."
+  },
+  {
+    "id": 4,
+    "category": "Admissions",
+    "question": "When do admissions open and close for the academic year?",
+    "answer": "Admissions typically open in March for the August intake. The standard application deadline is June 30, with late applications accepted until July 15 subject to seat availability."
+  },
+  {
+    "id": 5,
+    "category": "Admissions",
+    "question": "What documents are required during admission counseling?",
+    "answer": "You need to bring original and photocopies of Class 10 and Class 12 mark sheets, transfer certificate, migration certificate, character certificate, entrance exam scorecard, passport-size photographs, and government photo ID."
+  },
+  {
+    "id": 6,
+    "category": "Admissions",
+    "question": "Is there an entrance exam for B.Tech and MBA admissions?",
+    "answer": "Yes. B.Tech admissions accept JEE Main or the University Engineering Entrance Test (UEET), while MBA admissions accept CAT, MAT, XAT, or the University Management Aptitude Test."
+  },
+  {
+    "id": 7,
+    "category": "Admissions",
+    "question": "Can international students apply for admission?",
+    "answer": "Yes, international students can apply through the International Admissions Cell. They must submit academic transcripts translated into English, passport copies, and English proficiency scores (IELTS/TOEFL) if applicable."
+  },
+  {
+    "id": 8,
+    "category": "Courses",
+    "question": "What undergraduate and postgraduate courses does the university offer?",
+    "answer": "The university offers B.Tech, B.Sc, BBA, B.Com, and BA at the undergraduate level, and M.Tech, MBA, M.Sc, MCA, and MA at the postgraduate level across Engineering, Management, Sciences, and Humanities."
+  },
+  {
+    "id": 9,
+    "category": "Courses",
+    "question": "What specializations are available in B.Tech Computer Science?",
+    "answer": "B.Tech Computer Science & Engineering offers specializations in Artificial Intelligence & Machine Learning, Data Science, Cybersecurity, Cloud Computing, and Internet of Things (IoT)."
+  },
+  {
+    "id": 10,
+    "category": "Courses",
+    "question": "Are elective courses or minor degrees available?",
+    "answer": "Yes, students can choose interdisciplinary open electives from the third semester onwards and can earn an optional Minor Degree by completing 18 additional credits in another department."
+  },
+  {
+    "id": 11,
+    "category": "Courses",
+    "question": "What is the duration of undergraduate and postgraduate degree programs?",
+    "answer": "B.Tech programs run for 4 years (8 semesters), while BBA, B.Sc, B.Com, and BA programs are 3 or 4 years depending on the Honours track. Most postgraduate programs (M.Tech, MBA, MCA, M.Sc) are 2 years (4 semesters)."
+  },
+  {
+    "id": 12,
+    "category": "Courses",
+    "question": "Does the university follow the credit-based semester system?",
+    "answer": "Yes, the university follows the Choice-Based Credit System (CBCS) with two regular semesters per academic year (Odd: August–December, Even: January–May) plus an optional summer term."
+  },
+  {
+    "id": 13,
+    "category": "Courses",
+    "question": "Can I change my branch or major after the first year?",
+    "answer": "Yes, B.Tech students can apply for a branch change at the end of the first year if they have a minimum CGPA of 8.5, zero backlogs, and vacant seats are available in the target department."
+  },
+  {
+    "id": 14,
+    "category": "Fees",
+    "question": "What is the annual tuition fee for B.Tech, MBA, and other courses?",
+    "answer": "Annual tuition fees range from INR 1,40,000 for B.Tech and INR 1,60,000 for MBA to INR 75,000–95,000 for BBA, B.Sc, and B.Com programs. Detailed semester-wise fee schedules are published on the Finance Portal."
+  },
+  {
+    "id": 15,
+    "category": "Fees",
+    "question": "How can I pay my semester tuition fees online?",
+    "answer": "Tuition fees can be paid online through the Student Portal using UPI, net banking, debit/credit cards, or NEFT/RTGS challan. An instant digital receipt is generated after successful payment."
+  },
+  {
+    "id": 16,
+    "category": "Fees",
+    "question": "Can I pay the tuition fee in installments?",
+    "answer": "Yes, students experiencing financial difficulty can apply to the Accounts Office before the due date to split semester fees into two equal installments with prior approval."
+  },
+  {
+    "id": 17,
+    "category": "Fees",
+    "question": "What is the late fee penalty for delayed fee payment?",
+    "answer": "A late fine of INR 100 per day applies after the payment deadline for the first 15 days. After 15 days, a flat late fee of INR 2,000 applies and portal registration may be temporarily held."
+  },
+  {
+    "id": 18,
+    "category": "Fees",
+    "question": "What is the fee refund policy if I withdraw my admission?",
+    "answer": "If admission is withdrawn before the commencement of classes, 90% of the tuition fee is refunded after deducting a INR 1,000 processing charge. Refunds within 15 days after classes start are processed as per UGC guidelines."
+  },
+  {
+    "id": 19,
+    "category": "Fees",
+    "question": "Is there a separate caution deposit required at admission?",
+    "answer": "Yes, a one-time refundable caution deposit of INR 10,000 (INR 5,000 additional for hostel residents) is collected at admission and refunded upon graduation or clearance."
+  },
+  {
+    "id": 20,
+    "category": "Examinations",
+    "question": "How are semester examinations and internal assessments graded?",
+    "answer": "Each course is evaluated on a 100-mark scale: 40% continuous internal assessment (quizzes, assignments, mid-semester test, and lab work) and 60% end-semester examination."
+  },
+  {
+    "id": 21,
+    "category": "Examinations",
+    "question": "Where can I download my exam hall ticket or admit card?",
+    "answer": "Admit cards are released on the Student Examination Portal 7 days prior to the start of end-semester exams, provided all fee dues are cleared and attendance requirements are met."
+  },
+  {
+    "id": 22,
+    "category": "Examinations",
+    "question": "What is the minimum passing grade and CGPA requirement?",
+    "answer": "Students must score at least 40% overall (and a minimum of 35% in the end-semester exam) to pass a course. A minimum CGPA of 5.0 is required for graduation."
+  },
+  {
+    "id": 23,
+    "category": "Examinations",
+    "question": "How do I apply for re-evaluation or paper rechecking?",
+    "answer": "You can apply for answer script viewing and re-evaluation online via the Examination Portal within 7 working days of result publication by paying INR 500 per subject."
+  },
+  {
+    "id": 24,
+    "category": "Examinations",
+    "question": "What happens if I fail a subject or have a backlog?",
+    "answer": "If you fail a subject, you can clear the backlog in the next supplementary examination or alongside the corresponding odd/even semester exam by registering during the backlog exam window."
+  },
+  {
+    "id": 25,
+    "category": "Examinations",
+    "question": "How do I request official transcripts or a provisional degree certificate?",
+    "answer": "Official transcripts and provisional certificates can be requested through the Controller of Examinations portal. Processing takes 5 to 7 working days for digital or sealed physical copies."
+  },
+  {
+    "id": 26,
+    "category": "Attendance",
+    "question": "What is the minimum attendance percentage required to sit for exams?",
+    "answer": "Students must maintain at least 75% attendance in every theory and laboratory course to be eligible to appear in the end-semester examinations."
+  },
+  {
+    "id": 27,
+    "category": "Attendance",
+    "question": "How can I check my daily or subject-wise attendance record?",
+    "answer": "You can track your live subject-wise attendance percentage anytime on the Student ERP Portal or the official campus mobile app."
+  },
+  {
+    "id": 28,
+    "category": "Attendance",
+    "question": "Can medical leave or duty leave compensate for low attendance?",
+    "answer": "Yes. Up to 10% attendance relaxation (bringing the minimum threshold to 65%) may be granted by the Dean upon submitting verified medical certificates or official university event/sports duty letters within 5 days of return."
+  },
+  {
+    "id": 29,
+    "category": "Attendance",
+    "question": "What happens if my attendance falls below 75%?",
+    "answer": "Students with attendance below 75% (without approved medical/duty condonation) are detained from writing the end-semester exam for that course and must re-register during the summer term or next cycle."
+  },
+  {
+    "id": 30,
+    "category": "Placements",
+    "question": "How does the Training and Placement Cell support students?",
+    "answer": "The Training and Placement (T&P) Cell conducts aptitude workshops, technical coding bootcamps, resume reviews, mock interviews, and coordinates on-campus and pooled recruitment drives with top companies."
+  },
+  {
+    "id": 31,
+    "category": "Placements",
+    "question": "Which companies visit the campus for placements?",
+    "answer": "Leading recruiters include TCS, Infosys, Wipro, Accenture, Deloitte, Amazon, Microsoft, Capgemini, Cognizant, Bosch, and several high-growth startups across software, consulting, and core engineering."
+  },
+  {
+    "id": 32,
+    "category": "Placements",
+    "question": "What is the average and highest salary package offered in placements?",
+    "answer": "In the recent placement cycle, the overall average package was INR 6.8 LPA (INR 9.2 LPA for CSE/IT), with the highest domestic package reaching INR 34 LPA."
+  },
+  {
+    "id": 33,
+    "category": "Placements",
+    "question": "Are internships mandatory for graduation?",
+    "answer": "Yes, a 6-to-8 week summer internship after the third year (or a full-semester industry internship in the final year) is mandatory for B.Tech, MBA, and MCA programs."
+  },
+  {
+    "id": 34,
+    "category": "Placements",
+    "question": "What are the eligibility criteria to participate in campus placements?",
+    "answer": "Students must register with the T&P Cell, maintain at least 75% attendance in placement training sessions, and meet company-specific criteria (typically CGPA >= 6.5 with no active backlogs)."
+  },
+  {
+    "id": 35,
+    "category": "Scholarships",
+    "question": "What scholarships are offered by the university?",
+    "answer": "The university offers Merit-Based Tuition Waivers (25% to 100%), Need-Based Financial Aid, Sports & Cultural Excellence Scholarships, and Sibling/Alumni Concessions."
+  },
+  {
+    "id": 36,
+    "category": "Scholarships",
+    "question": "How do I apply for a merit scholarship?",
+    "answer": "Top rankers in entrance exams receive automatic consideration at admission. Continuing students with a semester GPA of 9.0 or higher can apply via the Scholarship Portal in August each year."
+  },
+  {
+    "id": 37,
+    "category": "Scholarships",
+    "question": "Are government scholarships and education loans supported?",
+    "answer": "Yes, the university is registered on the National Scholarship Portal (NSP) and state scholarship portals, and provides bona fide fee letters to assist students with bank education loans."
+  },
+  {
+    "id": 38,
+    "category": "Scholarships",
+    "question": "What conditions must I meet to renew my scholarship every year?",
+    "answer": "Scholarship renewal requires maintaining a minimum CGPA of 8.0, clearing all subjects on the first attempt without backlogs, maintaining 75%+ attendance, and having no disciplinary violations."
+  },
+  {
+    "id": 39,
+    "category": "Hostel",
+    "question": "Does the university provide separate hostel facilities for boys and girls?",
+    "answer": "Yes, the campus has secure, separate residential hostels for boys and girls with 24/7 security, CCTV surveillance, wardens, and biometric entry."
+  },
+  {
+    "id": 40,
+    "category": "Hostel",
+    "question": "What amenities are included in the hostel rooms and fees?",
+    "answer": "Hostel rooms include a bed, study table, chair, wardrobe, ceiling fan, high-speed Wi-Fi, 24-hour power backup, purified drinking water, laundry service, and access to common recreation rooms and gym."
+  },
+  {
+    "id": 41,
+    "category": "Hostel",
+    "question": "What is the annual hostel and mess fee?",
+    "answer": "Annual hostel accommodation ranges from INR 75,000 for triple-sharing non-AC rooms to INR 1,25,000 for single/twin AC rooms. Mess charges are INR 48,000 per year for four nutritious meals daily."
+  },
+  {
+    "id": 42,
+    "category": "Hostel",
+    "question": "How can I book a hostel room after admission?",
+    "answer": "Once your admission fee is confirmed, log in to the Hostel Allotment Portal, select your preferred room type (AC/Non-AC, single/twin/triple), and pay the hostel booking deposit. Rooms are allotted first-come, first-served."
+  },
+  {
+    "id": 43,
+    "category": "Hostel",
+    "question": "What are the hostel curfew timings and visitor rules?",
+    "answer": "Hostel entry curfew is 10:00 PM on weekdays and 10:30 PM on weekends. Parents and approved guests may visit the common visitor lounge between 9:00 AM and 7:00 PM with valid ID registration."
+  },
+  {
+    "id": 44,
+    "category": "Hostel",
+    "question": "Is campus Wi-Fi available in hostels and academic blocks?",
+    "answer": "Yes, high-speed campus-wide Wi-Fi is available across all academic buildings, libraries, laboratories, and hostel blocks using your university student credentials."
+  },
+  {
+    "id": 45,
+    "category": "Campus Facilities",
+    "question": "What are the library timings and borrowing limits?",
+    "answer": "The Central Library is open from 8:00 AM to 10:00 PM on weekdays and 9:00 AM to 6:00 PM on weekends (extended to midnight during exams). Students can borrow up to 5 books for 14 days and access e-journals 24/7."
+  },
+  {
+    "id": 46,
+    "category": "Campus Facilities",
+    "question": "Is college bus transportation available for day scholars?",
+    "answer": "Yes, the university operates 35 air-conditioned and non-AC bus routes covering all major city hubs. Bus passes can be subscribed semester-wise through the Transport Office."
+  },
+  {
+    "id": 47,
+    "category": "Campus Facilities",
+    "question": "Are medical and health center facilities available on campus?",
+    "answer": "Yes, the Campus Health Center operates 24/7 with qualified doctors, nursing staff, basic pharmacy, and an on-call ambulance tied up with nearby multispecialty hospitals."
+  },
+  {
+    "id": 48,
+    "category": "Campus Facilities",
+    "question": "What sports and student clubs are active on campus?",
+    "answer": "The campus features cricket, football, basketball, tennis, badminton courts, a swimming pool, and an indoor gym, alongside 30+ student clubs for robotics, coding, debate, music, dance, and entrepreneurship."
+  },
+  {
+    "id": 49,
+    "category": "Contact",
+    "question": "What is the university campus address and office hours?",
+    "answer": "The campus is located at Knowledge Park Avenue, Sector 14, EduCity - 560100. Administrative offices are open Monday to Saturday from 9:00 AM to 5:00 PM (closed on second Saturdays and public holidays)."
+  },
+  {
+    "id": 50,
+    "category": "Contact",
+    "question": "How can I contact the Admissions Office by phone or email?",
+    "answer": "You can reach the Admissions Helpline at +91-80-4567-8900 (Mon–Sat, 9:00 AM – 6:00 PM) or email admissions@horizonuniversity.edu."
+  },
+  {
+    "id": 51,
+    "category": "Contact",
+    "question": "Who should I contact for fee receipts, ID cards, or bonafide certificates?",
+    "answer": "For fee queries contact accounts@horizonuniversity.edu. For student ID cards, bonafide certificates, and general records, visit the Student Facilitation Center (Block A, Ground Floor) or email studentdesk@horizonuniversity.edu."
+  },
+  {
+    "id": 52,
+    "category": "Contact",
+    "question": "How do I reach the Hostel Warden or Placement Cell?",
+    "answer": "Hostel queries can be sent to hostel@horizonuniversity.edu (+91-80-4567-8912), and Placement Cell inquiries can be directed to placements@horizonuniversity.edu (+91-80-4567-8920)."
+  },
+  {
+    "id": 53,
+    "category": "Contact",
+    "question": "How can I schedule a campus tour before applying?",
+    "answer": "Prospective students and parents can book a guided campus tour Monday through Saturday via the 'Visit Campus' form on our website or by calling the Admissions Desk 24 hours in advance."
+  },
+  {
+    "id": 54,
+    "category": "General",
+    "question": "How do I reset my Student ERP Portal password?",
+    "answer": "Click 'Forgot Password' on the Student ERP login page and enter your university email or enrollment number to receive a reset link. If locked out, contact IT Support at itsupport@horizonuniversity.edu."
+  },
+  {
+    "id": 55,
+    "category": "General",
+    "question": "Is ragging prohibited on campus and how do I report grievances?",
+    "answer": "Yes, the university enforces a strict zero-tolerance anti-ragging policy. Students can report any incident confidentially 24/7 via the Anti-Ragging Helpline (+91-80-4567-8999) or the online Grievance Redressal Portal."
+  }
+]
